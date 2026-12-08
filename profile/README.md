@@ -45,7 +45,7 @@
 
 ### [VoxFlow](https://github.com/xianling-music/voxflow)
 
-面向 Apple Silicon 的 AI 音频工作台，在本机做文字转语音、声音克隆和音色设计，也支持 Suno 音乐生成。
+面向 Apple Silicon 的 AI 音频工作台，在本机做文字转语音、声音克隆和音色设计。
 
 [了解 VoxFlow](https://github.com/xianling-music/voxflow)
 

@@ -1,8 +1,8 @@
 # 仙灵音乐
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xianling-music/logo-dark.svg">
-  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xianling-music/logo-light.svg" alt="仙灵music · 暮紫音波" width="128">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/xianling-music/logo-dark.svg">
+  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/xianling-music/logo-light.svg" alt="仙灵music · 暮紫音波" width="128">
 </picture>
 
 做音乐，也做让音乐创作更自由的工具。

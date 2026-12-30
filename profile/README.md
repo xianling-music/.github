@@ -43,11 +43,11 @@
 
 [在线使用](https://jianpu.webkubor.online/) · [查看源码](https://github.com/xianling-music/jianpu-editor)
 
-### [VoxFlow](https://github.com/xianling-music/voxflow)
+### [muse·tv](https://github.com/museav-ai/muse-tv)
 
-面向 Apple Silicon 的 AI 音频工作台，在本机做文字转语音、声音克隆和音色设计。
+本地短剧与短视频工作台。原 VoxFlow 声流的文字转语音、声音克隆和音色设计已并入这里。
 
-[了解 VoxFlow](https://github.com/xianling-music/voxflow)
+[下载 macOS 版](https://github.com/museav-ai/muse-tv/releases/latest) · [官网](https://museav-ai.github.io/muse-tv/)
 
 ### 仙灵music · Suno 音乐定制
 
